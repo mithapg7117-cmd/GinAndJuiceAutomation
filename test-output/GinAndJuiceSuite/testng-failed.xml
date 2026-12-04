@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [GinAndJuiceSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="GinAndJuiceTests(failed)">
+    <classes>
+      <class name="blog.BlogTest">
+        <methods>
+          <include name="searchEmpty"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- blog.BlogTest -->
+      <class name="catalogtests.CartTest">
+        <methods>
+          <include name="tc_05_verifyNavigationAfterLoginFailure"/>
+          <include name="tc_crt_13_missingBackOrContinueShoppingOption"/>
+          <include name="openPromisePageAndCheckBackButton"/>
+          <include name="tc_crt_12_placeOrderButton"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- catalogtests.CartTest -->
+      <class name="catalogtests.SearchProduct">
+        <methods>
+          <include name="verifySearchFullProductName"/>
+          <include name="afterEachTest"/>
+          <include name="setUp"/>
+          <include name="goToProductPage"/>
+          <include name="verifyEmptySearch"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- catalogtests.SearchProduct -->
+    </classes>
+  </test> <!-- GinAndJuiceTests(failed) -->
+</suite> <!-- Failed suite [GinAndJuiceSuite] -->
