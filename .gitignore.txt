@@ -1,7 +1,0 @@
-target/
-test-output/
-.settings/
-.classpath
-.project
-*.class
-*.log
